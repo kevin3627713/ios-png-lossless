@@ -84,7 +84,9 @@ final class PhotoBridge {
                 controller.present(UIDocumentPickerViewController(forExporting: lastExports, asCopy: true), animated: true)
                 reply(nil)
             case "settings":
-                if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                if let url = URL(string: UIApplication.openSettingsURLString) {
+                    UIApplication.shared.open(url, options: [:], completionHandler: nil)
+                }
                 reply(nil)
             default:
                 reply(FlutterMethodNotImplemented)
