@@ -1,0 +1,29 @@
+# Repository-level ignores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated archives
+*.zip
+*.ipa
+
+# Never commit signing material
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.pem
+*.key
+
+# Flutter build/publishing outputs and local configuration
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+dist/
+coverage/
+*.iml
+.env
+.env.*
